@@ -1,0 +1,22 @@
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::  VERSION 0.7 UPDATE  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+1. new level selection screen added
+2. changes in gamestate (gameplay_Gryffindor removed) instead gamestate GAMEPLAY and housestate GRYFFINDOR now being used
+3. back button hover not working fixed.
+4. hero appearing faster than background fixed.
+5. utils.hpp is now menuManager.hpp
+6. harry_walk() in iDraw() is now heroMovement()
+7. newer version of igraphics is used (iKeyboard fixed)
+
+
+::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::  VERSION 0.8 UPDATE  ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
+1. hero.hpp --> sprite.hpp 
+2. struct used in sprite.hpp and code refactored accordingly
+3. level bg is loaded from levelManager.hpp
+4. camera is used by updateLevelScroll
+5. hero movement is shifted to sprite.hpp, now called by a function in ifxedupdate
+
+bugs: white streak at the end of the level, running animation too fast
